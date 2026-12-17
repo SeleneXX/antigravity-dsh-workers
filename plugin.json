@@ -1,0 +1,12 @@
+{
+  "name": "dsh-workers",
+  "displayName": "DSH Workers",
+  "version": "0.5.0",
+  "description": "将 DeepSeek Harness (dsh headless) 封装为并行子代理 MCP 服务与侧边栏实时监控面板，支持 solo/subagent/teams 模式、思考强度控制与会话续传。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开 DSH Workers 实时监控侧边栏",
+    "用 dsh_spawn 并行调研当前项目的核心模块结构",
+    "开启 teams 模式让 DeepSeek Flash 协作完成该子任务"
+  ]
+}
